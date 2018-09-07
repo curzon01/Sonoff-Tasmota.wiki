@@ -1,11 +1,11 @@
 # Conrad/ELV RSU Modification
 
-This page decribes the modification for [ELV RSU](https://www.elv.de/FS20-Funk-Rollladenschalter-FS20-RSU/x.aspx/cid_726/detail_31420) devices using Tasmota.
+This page decribes the modification for [ELV RSU](https://www.elv.de/FS20-Funk-Rollladenschalter-FS20-RSU/x.aspx/cid_726/detail_31420) devices using [Sonoff Tasmota](https://github.com/arendst/Sonoff-Tasmota).
 
 If you are looking for original documention, go to [Sonoff Tasmota Wiki](https://github.com/arendst/Sonoff-Tasmota/wiki).
 
 ## Purpose
-Modification of the roller shutter controls [ELV RSU](https://www.elv.de/FS20-Funk-Rollladenschalter-FS20-RSU/x.aspx/cid_726/detail_31420) (FS20) to WLAN (using [ESP8266 ESP-12 module](https://cdn.itead.cc/media/catalog/product/i/m/im151118005_4_.jpg)) operation under [Tasmota](https://github.com/arendst/Sonoff-Tasmota).
+Modification of the roller shutter controls [ELV RSU](https://www.elv.de/FS20-Funk-Rollladenschalter-FS20-RSU/x.aspx/cid_726/detail_31420) (FS20) to WLAN (using [ESP8266 ESP-12 module](https://cdn.itead.cc/media/catalog/product/i/m/im151118005_4_.jpg)) operation under [Sonoff Tasmota](https://github.com/arendst/Sonoff-Tasmota).
 
 ### Hardware
 Since both μController, the RSU original ATMega and the new ESP8266, are operating with 3.3V and there is already a 3.3V regulator on RSU, no changes need to be made to the power supply. The tap of the supply voltage for the ESP-12 is done via the supply voltage pins of the 868MHz transmitter module, which is like the ATMega is unsoldered.
