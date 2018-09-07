@@ -1,5 +1,3 @@
-# Conrad/ELV RSU Modification
-
 This page decribes the modification for [ELV RSU](https://www.elv.de/FS20-Funk-Rollladenschalter-FS20-RSU/x.aspx/cid_726/detail_31420) devices using [Sonoff Tasmota](https://github.com/arendst/Sonoff-Tasmota).
 
 If you are looking for original documention, go to [Sonoff Tasmota Wiki](https://github.com/arendst/Sonoff-Tasmota/wiki).
